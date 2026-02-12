@@ -1,0 +1,597 @@
+/* ===== Responsive: use max-width only ===== */
+
+/* Large desktop: reduce header search so layout fits */
+@media (max-width: 1400px) {
+  .header__search {
+    min-width: 520px;
+  }
+
+  .header__inner {
+    gap: 40px;
+  }
+
+  .header__nav {
+    gap: 40px;
+  }
+}
+
+/* Desktop: further reduce header elements */
+@media (max-width: 1280px) {
+  .header__search {
+    min-width: 380px;
+  }
+
+  .header__inner {
+    gap: 32px;
+  }
+
+  .header__nav {
+    gap: 32px;
+  }
+}
+
+/* Tablet and down */
+@media (max-width: 1024px) {
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .ad-section__inner {
+    justify-content: center;
+  }
+
+  .ad-section__find-store {
+    order: 1;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .ad-section__weekly-ad-btn {
+    order: 2;
+  }
+
+  .ad-section__nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 28px;
+  }
+
+  .header__inner {
+    gap: 24px;
+  }
+
+  .header__nav {
+    gap: 24px;
+  }
+
+  .header__search {
+    min-width: 260px;
+    max-width: 100%;
+  }
+
+  /* Hero: stack main + grid */
+  .hero {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .hero__main {
+    min-height: 360px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero__overlay {
+    min-height: 360px;
+    height: 100%;
+    padding: 24px 20px 32px;
+  }
+
+  .hero__logo {
+    max-width: 180px;
+    margin-bottom: 14px;
+  }
+
+  .hero__tagline {
+    font-size: 1.25rem;
+    line-height: 1.25;
+    margin-bottom: 16px;
+  }
+
+  .hero__grid {
+    width: 100%;
+    min-width: 0;
+    min-height: 360px;
+  }
+
+  .hero__card {
+    flex: 1 1 calc(50% - 10px);
+  }
+
+  .hero__card:nth-child(1),
+  .hero__card:nth-child(2),
+  .hero__card:nth-child(3),
+  .hero__card:nth-child(4) {
+    min-width: 0;
+    min-height: 0;
+    max-width: none;
+    max-height: none;
+  }
+
+  .hero__card-text {
+    font-size: 0.875rem;
+    padding: 16px 20px;
+  }
+
+  .explore-section__grid {
+    gap: 20px;
+  }
+
+  .explore-card {
+    width: calc(25% - 15px);
+    min-width: 160px;
+  }
+}
+
+/* Small tablet / large phone */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .ad-section {
+    padding: 10px 0;
+  }
+
+  .ad-section__inner {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .ad-section__find-store {
+    width: auto;
+    order: 1;
+    font-size: 15px;
+  }
+
+  .ad-section__weekly-ad-btn {
+    order: 2;
+  }
+
+  .ad-section__nav {
+    order: 3;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .ad-section__nav a {
+    font-size: 13px;
+  }
+
+  .header {
+    padding: 12px 0;
+  }
+
+  .header__inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .header__logo {
+    text-align: center;
+    height: 50px;
+  }
+
+  .header__logo img {
+    margin-left: auto;
+    margin-right: auto;
+    height: 44px;
+    max-width: 136.13px;
+  }
+
+  .header__nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .header__nav a {
+    font-size: 15px;
+  }
+
+  .header__rperks img {
+    height: 32px;
+  }
+
+  .header__search {
+    min-width: 0;
+    width: 100%;
+  }
+
+  /* Hero: smaller heights */
+  .hero__main {
+    min-height: 300px;
+  }
+
+  .hero__overlay {
+    min-height: 300px;
+    height: 100%;
+    padding: 20px 16px 24px;
+  }
+
+  .hero__logo {
+    max-width: 160px;
+    margin-bottom: 12px;
+  }
+
+  .hero__tagline {
+    font-size: 1.125rem;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  .hero__slider-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero__slider-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hero__grid {
+    min-height: 300px;
+  }
+
+  .hero__card:nth-child(1),
+  .hero__card:nth-child(2),
+  .hero__card:nth-child(3),
+  .hero__card:nth-child(4) {
+    min-width: 0;
+    min-height: 200px;
+    max-width: none;
+    max-height: none;
+  }
+
+  .hero__card-overlay {
+    padding: 12px 16px;
+  }
+
+  .hero__card-text {
+    font-size: 0.8125rem;
+    padding: 14px 18px;
+  }
+
+  .hero__card-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero__card-arrow svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .explore-section {
+    padding: 40px 0 48px;
+  }
+
+  .explore-section__title {
+    font-size: 1.5rem;
+    margin-bottom: 32px;
+  }
+
+  .explore-section__grid {
+    gap: 16px;
+  }
+
+  .explore-card {
+    width: calc(33.333% - 11px);
+    min-width: 140px;
+    padding: 20px 12px;
+  }
+
+  .explore-card__icon {
+    margin-bottom: 12px;
+  }
+
+  .explore-card__icon img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .explore-card__label {
+    font-size: 0.875rem;
+  }
+}
+
+/* Phone */
+@media (max-width: 480px) {
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .ad-section {
+    padding: 8px 0;
+  }
+
+  .ad-section__inner {
+    gap: 10px;
+  }
+
+  .ad-section__find-store {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .ad-section__weekly-ad-btn {
+    font-size: 14px;
+    line-height: 22px;
+    padding: 8px 20px;
+  }
+
+  .ad-section__nav {
+    gap: 16px;
+  }
+
+  .ad-section__nav a {
+    font-size: 12px;
+  }
+
+  .header {
+    padding: 10px 0;
+  }
+
+  .header__inner {
+    gap: 12px;
+  }
+
+  .header__logo {
+    height: 44px;
+  }
+
+  .header__logo img {
+    height: 38px;
+  }
+
+  .header__nav {
+    gap: 16px;
+  }
+
+  .header__nav a {
+    font-size: 14px;
+  }
+
+  .header__rperks img {
+    height: 28px;
+  }
+
+  .header__search {
+    padding: 8px 14px;
+  }
+
+  .header__search-input {
+    font-size: 14px;
+  }
+
+  /* Hero: compact on phone */
+  .hero__main {
+    min-height: 260px;
+  }
+
+  .hero__overlay {
+    min-height: 260px;
+    height: 100%;
+    padding: 16px 12px 20px;
+  }
+
+  .hero__logo {
+    max-width: 140px;
+    margin-bottom: 10px;
+  }
+
+  .hero__tagline {
+    font-size: 1rem;
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+
+  .hero__slider-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero__slider-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .hero__grid {
+    min-height: 260px;
+  }
+
+  .hero__card {
+    flex: 1 1 100%;
+  }
+
+  .hero__card,
+  .hero__card:nth-child(1),
+  .hero__card:nth-child(2),
+  .hero__card:nth-child(3),
+  .hero__card:nth-child(4) {
+    min-width: 0;
+    min-height: 140px;
+    max-width: none;
+    max-height: none;
+  }
+
+  .hero__card-overlay {
+    padding: 10px 12px;
+  }
+
+  .hero__card-text {
+    font-size: 0.75rem;
+    padding: 12px 16px;
+  }
+
+  .hero__card-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero__card-arrow svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .explore-section {
+    padding: 32px 0 40px;
+  }
+
+  .explore-section__title {
+    font-size: 1.25rem;
+    margin-bottom: 24px;
+  }
+
+  .explore-section__grid {
+    gap: 12px;
+  }
+
+  .explore-card {
+    width: calc(50% - 6px);
+    min-width: 0;
+    padding: 16px 10px;
+  }
+
+  .explore-card__icon {
+    margin-bottom: 10px;
+  }
+
+  .explore-card__icon img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .explore-card__label {
+    font-size: 0.8125rem;
+  }
+}
+
+/* Small phone */
+@media (max-width: 360px) {
+  .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .ad-section__nav {
+    gap: 12px;
+  }
+
+  .ad-section__nav a {
+    font-size: 11px;
+  }
+
+  .header__nav {
+    gap: 12px;
+  }
+
+  .header__nav a {
+    font-size: 13px;
+  }
+
+  .hero__main {
+    min-height: 220px;
+  }
+
+  .hero__overlay {
+    min-height: 220px;
+    height: 100%;
+    padding: 12px 10px 16px;
+  }
+
+  .hero__logo {
+    max-width: 120px;
+    margin-bottom: 8px;
+  }
+
+  .hero__tagline {
+    font-size: 0.875rem;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+
+  .hero__slider-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero__slider-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .hero__grid {
+    min-height: 220px;
+  }
+
+  .hero__card,
+  .hero__card:nth-child(1),
+  .hero__card:nth-child(2),
+  .hero__card:nth-child(3),
+  .hero__card:nth-child(4) {
+    min-width: 0;
+    min-height: 120px;
+    max-width: none;
+    max-height: none;
+  }
+
+  .hero__card-text {
+    font-size: 0.6875rem;
+    padding: 10px 12px;
+  }
+
+  .hero__card-arrow {
+    width: 28px;
+    height: 28px;
+  }
+
+  .hero__card-arrow svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .explore-section {
+    padding: 24px 0 32px;
+  }
+
+  .explore-section__title {
+    font-size: 1.125rem;
+    margin-bottom: 20px;
+  }
+
+  .explore-section__grid {
+    gap: 10px;
+  }
+
+  .explore-card {
+    width: calc(50% - 5px);
+    padding: 12px 8px;
+  }
+
+  .explore-card__icon img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .explore-card__label {
+    font-size: 0.75rem;
+  }
+}
